@@ -115,7 +115,7 @@ function CatalogPage({ sharedCategoryId }: { sharedCategoryId: string | null }) 
     </nav>{!isShared && menu && <div className="mobile-menu" id="mobile-menu"><a href="#catalogo" onClick={() => chooseCategory('all')}>Toda la colección</a>{categories.map(c => <button key={c.id} onClick={() => chooseCategory(c.id)}>{c.name}<span>{c.subtitle}</span></button>)}<a href="#nosotros" onClick={() => setMenu(false)}>Nosotros</a></div>}</header>
 
     <main>
-      {!isShared && <><section className="hero" id="inicio"><div className="hero-visual"><img src={store.hero.image} alt="Logo de Fiore’s Store en verde suave y dorado" width="1359" height="1157" fetchPriority="high"/><span>ROPA & ACCESORIOS PARA MUJER</span></div><div className="hero-overlay"/>
+      {!isShared && <><section className="hero" id="inicio"><div className="hero-visual"><img src={store.hero.image} alt="Ambientación editorial de boutique con vestidos verdes y champagne, y detalles dorados" width="1536" height="1024" fetchPriority="high"/></div><div className="hero-overlay"/>
         <div className="hero-inner"><div className="hero-copy"><span className="eyebrow"><span className="tiny-star">✳</span> {store.hero.eyebrow}</span><h1>{store.hero.title}<br/><em>{store.hero.titleAccent}</em></h1><p>{store.hero.subtitle}</p><a className="button primary" href="#catalogo">Explorar catálogo</a><div className="hero-note"><span className="note-line"/> Un estilo para cada momento de tu vida.</div></div></div>
         <div className="hero-stamp"><Icon name="sun" size={28}/><span>TU<br/>ESENCIA</span></div>
       </section>
