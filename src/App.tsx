@@ -107,7 +107,7 @@ function CatalogPage({ sharedCategoryId }: { sharedCategoryId: string | null }) 
 
   return <div className={isShared ? 'shared-catalog' : undefined} style={{ '--primary': store.colors.primary, '--accent': store.colors.accent, '--background': store.colors.background } as CSSProperties}>
     <a className="skip-link" href="#catalogo">Ir al catálogo</a>
-    <div className="announcement-bar"><span>FIORE’S STORE · ROPA & ACCESORIOS</span><span className="announcement-extra">VISTE TU ESENCIA</span></div>
+    <div className="announcement-bar"><span>FIORE’S STORE · ROPA & ACCESORIOS</span><span className="announcement-extra">QUE EMPIECE LA CELEBRACIÓN</span></div>
     <header className="nav-shell"><nav className="navbar" aria-label="Navegación principal">
       <a href="/" className="brand" aria-label={`${store.name}, inicio`}><img src={store.logo} alt="" width="44" height="44"/><span>{store.name}<small>{store.tagline}</small></span></a>
       {!isShared && <div className="desktop-nav"><a href="#catalogo" onClick={() => chooseCategory('all')}>Colección</a>{categories.map(c => <button key={c.id} onClick={() => chooseCategory(c.id)}>{c.name}</button>)}<a href="#nosotros">Nosotros</a></div>}
@@ -116,7 +116,7 @@ function CatalogPage({ sharedCategoryId }: { sharedCategoryId: string | null }) 
 
     <main>
       {!isShared && <><section className="hero" id="inicio"><div className="hero-visual"><img src={store.hero.image} alt="Ambientación editorial de boutique con vestidos verdes y champagne, y detalles dorados" width="1536" height="1024" fetchPriority="high"/></div><div className="hero-overlay"/>
-        <div className="hero-inner"><div className="hero-copy"><span className="eyebrow"><span className="tiny-star">✳</span> {store.hero.eyebrow}</span><h1>{store.hero.title}<br/><em>{store.hero.titleAccent}</em></h1><p>{store.hero.subtitle}</p><a className="button primary" href="#catalogo">Explorar catálogo</a><div className="hero-note"><span className="note-line"/> Un estilo para cada momento de tu vida.</div></div></div>
+        <div className="hero-inner"><div className="hero-copy"><span className="eyebrow">{store.hero.eyebrow}</span><h1>{store.hero.title}<br/><em>{store.hero.titleAccent}</em></h1><p>{store.hero.subtitle}</p><a className="button primary" href="#catalogo">Encontrar mi vestido</a><div className="hero-note"><span className="note-line"/> Elige tu favorito. Consúltanos por WhatsApp.</div></div></div>
         <div className="hero-stamp"><Icon name="sun" size={28}/><span>TU<br/>ESENCIA</span></div>
       </section>
       <div className="values-strip"><span><Icon name="heart"/> Estilo que te acompaña</span><span><Icon name="sun"/> Para momentos especiales</span><span><Icon name="chat"/> Visítanos en nuestras tiendas</span></div></>}

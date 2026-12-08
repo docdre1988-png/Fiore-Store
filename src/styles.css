@@ -45,3 +45,6 @@ body{background:#dfe4c3}.announcement-bar{background:#35432c;color:#eee2b7;borde
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .product-card .card-bottom{flex-wrap:wrap;gap:10px}.product-card .inquiry-button{width:100%;font-size:.875rem;min-height:44px}.product-card .product-title-row{align-items:flex-start;flex-wrap:wrap}.product-card .product-title-row h3{flex:1 1 100%}.product-card .price{font-size:.875rem}.product-card .product-photo{aspect-ratio:2/3}.product-card .product-photo img{object-fit:contain}
+
+/* Titular de portada: mantener el CTA visible con el nuevo texto. */
+.hero-copy h1{font-size:clamp(3rem,4.8vw,4.5rem);line-height:1.08;letter-spacing:-1.8px}.hero-copy>.eyebrow{gap:0}@media(max-width:800px){.hero-copy h1{font-size:3.3rem}}@media(max-width:580px){.hero-copy h1{font-size:clamp(2.25rem,9vw,3rem);line-height:1.12;letter-spacing:-1px}.hero-inner{padding-bottom:38px}.hero-copy>p{margin-bottom:22px}}
